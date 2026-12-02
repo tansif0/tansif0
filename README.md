@@ -20,17 +20,19 @@
   />
 </p>
 
+
 <p align="center">
-  <a href="https://github.com/tansif0">
-    <img src="https://img.shields.io/badge/GitHub-tansif0-0B1220?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  <a href="https://github.com/tansif0" target="_blank">
+    <img src="https://img.shields.io/badge/-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
   </a>
-  <a href="www.linkedin.com/in/tansif-tushan">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  <a href="https://www.linkedin.com/in/tansif-tushan/" target="_blank">
+    <img src="https://img.shields.io/badge/-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
   <a href="mailto:tansiftushan@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-2563EB?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+    <img src="https://img.shields.io/badge/Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail Contact"/>
   </a>
 </p>
+
 
 ---
 
@@ -114,10 +116,11 @@ A selection of projects I'm building and improving.
 
 <!-- Replace the examples above with your real repository links when available. -->
 
+
 ---
 
 <!-- ===================== GITHUB STATS ===================== -->
-
+<!--
 ## 📊 GitHub Statistics
 
 <p align="center">
@@ -154,7 +157,7 @@ A selection of projects I'm building and improving.
 </p>
 
 ---
-
+-->
 <!-- ===================== CONNECT ===================== -->
 
 ## 🤝 Let's Connect
@@ -173,9 +176,11 @@ I'm always interested in learning, collaborating, and connecting with people wor
   </a>
 </p>
 
+<!--
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=tansif0&label=PROFILE%20VIEWS&color=2563EB&style=flat-square" alt="Profile views"/>
 </p>
+-->
 
 <p align="center">
   <i>The best way to learn is by creating.</i>
