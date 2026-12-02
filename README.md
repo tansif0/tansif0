@@ -24,10 +24,10 @@
   <a href="https://github.com/tansif0">
     <img src="https://img.shields.io/badge/GitHub-tansif0-0B1220?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
   </a>
-  <a href="YOUR_LINKEDIN_URL">
+  <a href="www.linkedin.com/in/tansif-tushan">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
-  <a href="mailto:YOUR_EMAIL">
+  <a href="mailto:tansiftushan@gmail.com">
     <img src="https://img.shields.io/badge/Email-Contact-2563EB?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
   </a>
 </p>
@@ -38,7 +38,7 @@
 
 ## 👨‍💻 About Me
 
-I'm a Computer Science and Engineering student interested in using technology to solve real-world problems.
+I'm a Computer Science and Engineering undergraduate student interested in using technology to solve real-world problems.
 
 - 🎓 Studying **Computer Science & Engineering**
 - 📊 Interested in **Data Science, data analysis, and discovering patterns**
@@ -162,10 +162,10 @@ A selection of projects I'm building and improving.
 I'm always interested in learning, collaborating, and connecting with people working in Data Science, AI/ML, and Software Engineering.
 
 <p align="center">
-  <a href="YOUR_LINKEDIN_URL">
+  <a href="www.linkedin.com/in/tansif-tushan">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
-  <a href="mailto:YOUR_EMAIL">
+  <a href="mailto:tansiftushan@gmail.com">
     <img src="https://img.shields.io/badge/Email-2563EB?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
   </a>
   <a href="https://github.com/tansif0">
@@ -178,7 +178,7 @@ I'm always interested in learning, collaborating, and connecting with people wor
 </p>
 
 <p align="center">
-  <i>Building. Learning. Improving. One commit at a time.</i>
+  <i>The best way to learn is by creating.</i>
 </p>
 
 <p align="center">
