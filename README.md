@@ -31,7 +31,7 @@
   <a href="https://github.com/tansif0">
     <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
   </a>
-  <!-- <a href="https://wa.me/01968097490">
+  <!-- <a href="https://wa.me/01">
     <img src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"/>
   </a> -->
 </p>
