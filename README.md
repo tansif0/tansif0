@@ -1,11 +1,11 @@
 
 <h1 align="center">Hi 👋, I'm Tansif Tushan</h1>
-<h3 align="center">AI & Machine Learning Enthusiast | Computer Vision | Aspiring Software Engineer</h3>
+<h3 align="center">AI & Machine Learning Enthusiast | Data Science | Aspiring Software Engineer</h3>
 
 <p align="center">
-  Passionate about Software Engineering, AI/ML, and Web Development.
+  Passionate about AI/ML, Software Engineering.
   <br/>
-  Currently learning React.js and Node.js.
+  Currently learning Web Development.
 </p>
 
 ---
@@ -14,8 +14,8 @@
 
 - 🎓 Computer Science and Engineering Undergraduate
 - 💻 Interested in AI/ML, Data Science, Software Engineering
-- 🌱 Currently learning React.js and Node.js
-- 🔐 Exploring new technologies 
+- 🌱 Currently learning Web Development
+- 🔐 Exploring Computer Vision 
 - 🚀 Building projects and improving my development skills
 - 🎯 Working towards becoming a professional software engineer
 
@@ -24,7 +24,7 @@
 ### 🛠️ Languages and Technologies
 
 <p>
-  <img src="https://skillicons.dev/icons?i=c,cpp,java,python,html,css,js,react,nodejs,git,github,mysql,oracle,vscode" />
+  <img src="https://skillicons.dev/icons?i=cpp,java,python,html,css,js,php,react,nodejs,git,github,mysql,oracle,vscode" />
 </p>
 
 ---
