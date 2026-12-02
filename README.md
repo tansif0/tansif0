@@ -1,6 +1,6 @@
 
 <h1 align="center">Hi 👋, I'm Tansif Tushan</h1>
-<h3 align="center">CSE Student | Aspiring Software Engineer</h3>
+<h3 align="center">AI & Machine Learning Enthusiast | Computer Vision | Aspiring Software Engineer</h3>
 
 <p align="center">
   Passionate about Software Engineering, AI/ML, and Web Development.
@@ -12,10 +12,10 @@
 
 ### 👨‍💻 About Me
 
-- 🎓 Computer Science and Engineering Student
-- 💻 Interested in Software Engineering and AI/ML
+- 🎓 Computer Science and Engineering Undergraduate
+- 💻 Interested in AI/ML, Data Science, Software Engineering
 - 🌱 Currently learning React.js and Node.js
-- 🔐 Exploring Cybersecurity
+- 🔐 Exploring new technologies 
 - 🚀 Building projects and improving my development skills
 - 🎯 Working towards becoming a professional software engineer
 
@@ -40,8 +40,8 @@
 ### 📊 GitHub Statistics
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true" height="165"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true" height="165"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=tansif0&show_icons=true&theme=tokyonight&hide_border=true" height="165"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=tansif0&layout=compact&theme=tokyonight&hide_border=true" height="165"/>
 </p>
 
 ---
@@ -49,7 +49,7 @@
 ### 🔥 Contribution Streak
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=YOUR_USERNAME&theme=tokyonight&hide_border=true"/>
+  <img src="https://streak-stats.demolab.com?user=tansif0&theme=tokyonight&hide_border=true"/>
 </p>
 
 ---
@@ -57,10 +57,10 @@
 ### 🤝 Connect With Me
 
 <p align="left">
-  <a href="https://linkedin.com/in/YOUR_LINKEDIN">
+  <a href="https://linkedin.com/in/tansif-tushan">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin"/>
   </a>
-  <a href="https://github.com/YOUR_USERNAME">
+  <a href="https://github.com/tansif0">
     <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github"/>
   </a>
 </p>
